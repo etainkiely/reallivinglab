@@ -197,3 +197,6 @@ h1,h2,h3,.serif{font-family:'Newsreader',Georgia,serif;font-weight:400;line-heig
 
 /* Current section */
 .navlinks a[aria-current="page"]{color:var(--ink);font-weight:650;border-bottom:1px solid var(--ochre);padding-bottom:3px}
+
+/* Four-space atlas */
+.space-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.space-card img,.space-placeholder{width:100%;height:280px;object-fit:cover}.space-placeholder{background:var(--hedge-deep);color:var(--paper-light);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;gap:12px}.space-placeholder>span:first-child{font-family:'Newsreader',Georgia,serif;font-size:3.3rem;letter-spacing:.07em}.space-placeholder small{font-size:.87rem}.space-placeholder-note{font-size:.75rem;color:#ddd2bb}.maudy-motto{font-family:'Newsreader',Georgia,serif;color:var(--hedge);font-size:1.55rem;font-style:italic;margin:24px 0 0}.maudy-motto+p{margin:4px 0 0}.navlinks{gap:15px}@media(max-width:620px){.space-grid{grid-template-columns:1fr}.space-card img,.space-placeholder{height:240px}}
