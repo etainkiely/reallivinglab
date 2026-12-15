@@ -1,0 +1,20 @@
+/* Project pages: use existing REAL palette and typography. */
+.skip{position:absolute;left:1rem;top:-10rem;z-index:100;background:var(--paper-light);color:var(--ink);padding:.75rem}.skip:focus{top:1rem}
+a:focus-visible,button:focus-visible{outline:3px solid #947342;outline-offset:4px}
+.project-hero{padding:64px 0;background:var(--paper-light);border-bottom:1px solid var(--line)}
+.project-hero h1{font-size:clamp(3rem,6.6vw,5.4rem);letter-spacing:-.04em;margin:12px 0 15px}
+.project-hero .tag{font-family:'Newsreader',Georgia,serif;font-size:1.55rem;font-style:italic;color:var(--hedge)}
+.project-hero p{max-width:680px}.project-hero .status,.project-card .status{font-size:.77rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--hedge)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.project-card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--paper-light);text-decoration:none;overflow:hidden}
+.project-card:hover{border-color:var(--hedge)}.project-card img,.project-card .sky-art{width:100%;height:220px;object-fit:cover;display:block}
+.project-card .body{padding:24px;flex:1}.project-card h3{font-size:2rem;margin:10px 0}.project-card p{color:var(--soft);margin:0 0 18px}.project-card .go{color:var(--hedge);font-weight:600}
+.project-visual{margin:0;background:var(--paper);border:1px solid var(--line);padding:12px}.project-visual img,.project-visual svg{display:block;width:100%;height:auto;max-height:430px;object-fit:cover}
+.project-visual figcaption{font-size:.83rem;color:var(--soft);padding:9px 5px 2px}
+.project-section{padding:55px 0;border-top:1px solid var(--line)}.project-section h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 18px}.project-section p{max-width:760px}
+.project-section li{margin:.5rem 0}.project-section .cards3 p{margin-bottom:0}
+.project-note{border-left:3px solid var(--ochre);background:var(--paper-deep);padding:16px 22px;margin:22px 0;max-width:840px}
+.project-navline{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:.85rem;margin-bottom:24px}
+.project-kicker{font-size:.8rem;color:var(--soft);letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:700px){.project-grid{grid-template-columns:1fr}.project-hero{padding:40px 0}.project-section{padding:38px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
